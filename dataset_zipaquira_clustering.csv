@@ -1,0 +1,201 @@
+Estacion,Afluencia_Pasajeros,Tiempo_Espera_Min,Indice_Congestion,Cluster
+La Paz,10,16,21,2
+Hospital,371,15,93,1
+Estación Tren,250,19,33,0
+La Paz,160,2,10,2
+Universidad,71,23,59,0
+Mercado,315,9,64,2
+Estación Tren,407,17,42,0
+Estación Tren,241,10,42,2
+La Paz,326,2,50,2
+Terminal,450,7,80,1
+Universidad,256,5,52,2
+La Paz,62,2,10,2
+Universidad,190,15,76,1
+Universidad,48,22,74,0
+Mercado,255,22,62,0
+Estación Tren,32,21,49,0
+Hospital,179,9,83,2
+Mercado,546,13,72,1
+Mercado,406,9,73,1
+Universidad,262,18,38,0
+Parque,10,2,10,2
+Estación Tren,303,17,21,0
+Terminal,285,18,75,1
+Mercado,389,25,31,0
+Hospital,64,23,44,0
+Parque,10,21,70,0
+Parque,360,20,10,0
+Terminal,353,20,55,0
+Mercado,503,12,100,1
+Hospital,47,7,43,2
+Estación Tren,127,14,16,2
+Centro,263,25,97,1
+Hospital,359,23,67,0
+Terminal,505,14,100,1
+Parque,365,2,18,2
+Estación Tren,350,22,45,0
+Hospital,147,2,30,2
+Centro,567,21,65,1
+Centro,692,7,39,1
+Universidad,250,6,82,2
+Universidad,209,17,33,0
+La Paz,144,17,53,0
+Terminal,604,10,78,1
+Mercado,596,9,65,1
+Hospital,302,18,91,1
+Hospital,465,18,33,0
+Mercado,340,18,52,0
+La Paz,35,12,51,2
+Parque,380,19,26,0
+Parque,152,4,10,2
+La Paz,178,2,44,2
+Parque,278,7,10,2
+Universidad,217,6,32,2
+Hospital,475,18,39,0
+La Paz,330,12,10,2
+Hospital,156,22,71,0
+Mercado,537,9,100,1
+Centro,384,7,42,2
+Universidad,244,21,68,0
+Estación Tren,326,22,28,0
+Universidad,253,24,58,0
+La Paz,91,2,10,2
+Estación Tren,171,4,70,2
+Centro,682,24,48,1
+La Paz,234,8,65,2
+Terminal,593,28,38,0
+Hospital,179,4,80,2
+Centro,315,14,57,0
+Hospital,491,15,87,1
+Parque,152,16,41,0
+Terminal,399,21,100,1
+Terminal,332,28,45,0
+Centro,537,29,98,1
+Terminal,661,8,41,1
+Estación Tren,71,11,34,2
+Terminal,487,8,81,1
+Hospital,314,18,94,1
+Hospital,405,9,62,1
+La Paz,306,2,12,2
+Hospital,132,10,25,2
+La Paz,20,9,46,2
+Hospital,132,23,48,0
+Estación Tren,459,17,62,1
+Mercado,300,13,71,1
+La Paz,106,8,47,2
+Universidad,132,24,48,0
+Parque,10,2,10,2
+Centro,349,24,34,0
+Hospital,239,14,44,0
+Terminal,273,13,100,1
+Mercado,562,10,47,1
+Hospital,243,14,85,1
+Terminal,444,26,38,0
+Parque,304,2,63,2
+Parque,322,6,47,2
+Parque,45,12,10,2
+Terminal,349,22,36,0
+Hospital,72,15,55,2
+Parque,91,10,10,2
+Estación Tren,237,20,49,0
+La Paz,79,21,31,0
+Terminal,417,21,38,0
+Terminal,635,8,79,1
+Hospital,266,3,36,2
+Terminal,543,29,95,1
+Terminal,658,28,34,0
+Parque,122,17,18,0
+Hospital,203,23,46,0
+Parque,42,20,27,0
+La Paz,320,15,72,1
+Mercado,474,26,37,0
+La Paz,213,8,54,2
+Mercado,499,12,46,1
+Parque,244,13,60,2
+La Paz,291,20,34,0
+Hospital,117,12,13,2
+Centro,417,11,65,1
+Parque,389,2,59,2
+Mercado,614,14,60,1
+Estación Tren,259,22,28,0
+Mercado,363,18,90,1
+Estación Tren,116,13,63,2
+Terminal,420,11,68,1
+La Paz,43,5,63,2
+Estación Tren,206,5,28,2
+Mercado,545,12,68,1
+Terminal,683,19,96,1
+Centro,568,26,74,1
+Hospital,278,16,22,0
+Hospital,167,4,67,2
+Hospital,271,24,29,0
+Estación Tren,462,9,81,1
+Centro,639,26,90,1
+Estación Tren,422,17,48,0
+La Paz,265,11,10,2
+Estación Tren,470,19,12,0
+Centro,366,16,100,1
+Centro,367,25,91,1
+La Paz,271,15,52,0
+Centro,418,25,54,0
+Mercado,527,29,85,1
+Centro,636,11,62,1
+Hospital,443,22,47,0
+Mercado,347,29,35,0
+Mercado,258,15,87,1
+La Paz,257,10,33,2
+Universidad,379,22,54,0
+Universidad,148,2,41,2
+Centro,486,7,74,1
+Mercado,695,21,90,1
+Universidad,460,3,56,2
+Universidad,492,23,30,0
+Centro,653,22,100,1
+Universidad,170,9,94,1
+Estación Tren,434,14,84,1
+Terminal,697,27,65,1
+La Paz,217,2,10,2
+Terminal,318,22,49,0
+Centro,482,13,86,1
+Hospital,271,6,27,2
+La Paz,63,20,36,0
+Centro,565,29,78,1
+Mercado,331,9,43,2
+Hospital,79,13,24,2
+Terminal,588,22,60,1
+Centro,221,25,30,0
+Mercado,604,11,83,1
+La Paz,223,20,10,0
+La Paz,173,12,10,2
+Parque,59,3,46,2
+Mercado,672,21,100,1
+Estación Tren,56,18,21,0
+Universidad,179,15,83,1
+Hospital,28,21,25,0
+Mercado,452,11,100,1
+Parque,18,10,65,2
+Universidad,166,17,33,0
+Universidad,323,17,37,0
+Centro,427,27,37,0
+Universidad,150,8,45,2
+Estación Tren,423,5,17,2
+La Paz,71,2,47,2
+Parque,10,3,49,2
+Universidad,139,24,59,0
+Centro,380,16,57,1
+Estación Tren,427,23,50,0
+Terminal,335,11,93,1
+La Paz,10,2,16,2
+La Paz,32,2,52,2
+Parque,375,18,10,0
+La Paz,339,8,62,2
+Universidad,441,20,42,0
+Centro,323,7,100,1
+La Paz,259,3,66,2
+La Paz,173,11,18,2
+Terminal,446,10,42,2
+Terminal,331,22,75,1
+Hospital,492,17,44,0
+Estación Tren,118,24,15,0
+Universidad,172,3,91,2
